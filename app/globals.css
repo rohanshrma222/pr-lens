@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0c0e;
+  --color-panel: #131519;
+  --color-panel-raised: #181b20;
+  --color-edge: #252a31;
+  --color-edge-bright: #333a44;
+  --color-text: #e9ecef;
+  --color-muted: #959ca6;
+  --color-faint: #6b727c;
+  --color-accent: #7cc4f8;
+  --color-warn: #f0b429;
+  --color-good: #6ee7a8;
+  --color-bad: #f08a8a;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Mermaid draws its own SVG; keep it fluid inside its panel. */
+.mermaid-host svg {
+  max-width: none;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
